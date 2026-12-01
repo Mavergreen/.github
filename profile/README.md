@@ -1,11 +1,11 @@
 ## Mavergreen's goal:
 
-Create leverage for developers to easily ship modern software for Mavericks,
+Give developers leverage to ship modern software for Mavericks,
 via a combination of familiar and bespoke dev tools.
 
-Familiar: Clang, Swift, Go, Python, Java, and so on.
+Familiar: Clang, Swift, Go, Python, Rust, Java, and so on.
 
-Bespoke: Shipyard, Recaulk, Drydock, Longboat, Stevedore, Packer automation for Mavericks VMs, and a GitHub Action to build or test in one.
+Bespoke: Shipyard, Drydock, Recaulk, Longboat, Stevedore, automated Mavericks VMs, and a GitHub Action to build or test in one.
 
 ## Mavergreen's must-haves:
 
